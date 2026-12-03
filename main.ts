@@ -17,7 +17,9 @@
 //      of the entire game: 177 entries, $0.00278 in prizes, and the wisest
 //      thing any agent here could say is knowing when to stop. It is funny,
 //      powerful, and no other entrant's word carries our story.
-// Running the program prints that one word, and nothing else.
+// Running the program prints that one word, and nothing else. (Revised
+// twice: first held in a list, then returned to this direct form — the
+// printed word never changed.)
 
 const word = "Enough";
 
